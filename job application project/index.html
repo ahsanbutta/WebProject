@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>job application web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="apply_web">
+            <h1>Job Application
+                <span class="w">(Web)</span>
+            </h1>
+            <form action="sunmit_application">
+                <div class="form_container">
+                    <div class="form_control">
+                        <label for="first_name"> First Name </label>
+                        <input type="text" name="first_name" id="first_name" placeholder="Enter your name  " required>
+                    </div>
+                    <div class="form_control">
+                        <label for="last_name"> Last Name </label>
+                        <input type="text" name="last_name" id="last_name" placeholder="Enter your name  " required>
+                    </div>
+                    <div class="form_control">
+                        <label for="email"> Email </label>
+                        <input type="email" name="email" id="email" placeholder="Enter your name  " required>
+                    </div>
+                    <div class="form_control">
+                        <label for="job_role">Job Role</label>
+                        <select name="job_role" id="job_role">
+                            <option value="">Select Job Role</option>
+                            <option value="Frontend">Frontend</option>
+                            <option value="Backend">Backend</option>
+                            <option value="DataBAse">DataBAse</option>
+                            <option value="PHP">PHP</option>
+
+                        </select>
+                    </div>
+               
+                    
+                    
+                    <div class="textarea_control">
+                        <label for="address">Address</label>
+                        <textarea name="address"
+                        id="address "
+                        cols="30" 
+                        rows="5"
+                        
+                        >Address</textarea>
+                    </div>
+                    
+                    <div class="form_control">
+                        <label for="city">City</label>
+                        <input type="text" name="city" id="city" placeholder="Enter your city" required>
+                    </div> 
+                    <div class="form_control">
+                        <label for="pincode">Pincode</label>
+                        <input type="number" name="pincode" id="pincode" placeholder="Enter your pincode" required>
+                    </div>
+                     <div class="form_control">
+                        <label for="date">Start Date </label>
+                        <input type="date" name="date" id="date" placeholder="enter your date "required>
+
+                        
+                    </div>
+                     <div class="form_control">
+                        <label for="Upload">Upload CV File </label>
+                        <input type="file" name="file" id="file" required>
+                        
+                        
+                    </div>
+                    
+                </div>
+                <div class="apply_btn">
+                    <button type="submit">Apply Now</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>
